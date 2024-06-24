@@ -15,9 +15,9 @@ MonoBehaviour:
   Plants:
     list:
     - Key: 1
-      Value: {fileID: 8140136482531120707, guid: a4adf2d829c2aae448736e0cb99d9d50, type: 3}
+      Value: {fileID: 11400000, guid: 6679e409baa127f4c93e50a04bcd318c, type: 2}
     - Key: 2
-      Value: {fileID: 8613427760112180836, guid: dec64ffbb42e333419fccbf9ac623bb2, type: 3}
+      Value: {fileID: 11400000, guid: 10f5ad6d5f02cdc42ab7f00dbe397026, type: 2}
     - Key: 3
-      Value: {fileID: 3517160849495145496, guid: 5a070fb2ba3801446b4137defabbd6a5, type: 3}
+      Value: {fileID: 11400000, guid: 5bd6bc6f30ebb0b43b4147098e0cbcae, type: 2}
     keyCollision: 0

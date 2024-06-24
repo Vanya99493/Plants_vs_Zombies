@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 95e8246b36b988f4093e3940b9a66b5b, type: 3}
+  m_Name: ZombiesSO
+  m_EditorClassIdentifier: 
+  Zombies:
+    list:
+    - Key: 1
+      Value: {fileID: 11400000, guid: 15f66d2c0ca394c46b2cea23d24c90a3, type: 2}
+    - Key: 2
+      Value: {fileID: 11400000, guid: 84063039231325a49aa404645567e6bd, type: 2}
+    - Key: 3
+      Value: {fileID: 11400000, guid: f37c42f5e96699b47b7ad01307892027, type: 2}
+    keyCollision: 0
